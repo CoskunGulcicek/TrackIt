@@ -1,0 +1,10 @@
+﻿{
+  "applications": {
+    "TrackIt.Web": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44348",
+      "path": "../../../src/TrackIt.Web/TrackIt.Web.csproj",
+      "kubernetesService": ".*-web$"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.Account": {
+      "version": "8.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "8.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "8.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "8.2.2",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "TrackIt.Application": {
+      "path": "src/TrackIt.Application/TrackIt.Application.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.Application.Tests": {
+      "path": "test/TrackIt.Application.Tests/TrackIt.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.Domain.Shared": {
+      "path": "src/TrackIt.Domain.Shared/TrackIt.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.Application.Contracts": {
+      "path": "src/TrackIt.Application.Contracts/TrackIt.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.HttpApi": {
+      "path": "src/TrackIt.HttpApi/TrackIt.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.HttpApi.Client": {
+      "path": "src/TrackIt.HttpApi.Client/TrackIt.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.Web": {
+      "path": "src/TrackIt.Web/TrackIt.Web.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.Web.Tests": {
+      "path": "test/TrackIt.Web.Tests/TrackIt.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.EntityFrameworkCore.Tests": {
+      "path": "test/TrackIt.EntityFrameworkCore.Tests/TrackIt.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.EntityFrameworkCore": {
+      "path": "src/TrackIt.EntityFrameworkCore/TrackIt.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.TestBase": {
+      "path": "test/TrackIt.TestBase/TrackIt.TestBase.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.Domain.Tests": {
+      "path": "test/TrackIt.Domain.Tests/TrackIt.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/TrackIt.HttpApi.Client.ConsoleTestApp/TrackIt.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "TrackIt.DbMigrator": {
+      "path": "src/TrackIt.DbMigrator/TrackIt.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "TrackIt.Domain": {
+      "path": "src/TrackIt.Domain/TrackIt.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
